@@ -1,0 +1,2338 @@
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+Shannon entropy gives the theoretical lower bound H <= L < H + 1 per byte.
+The quick brown fox jumps over the lazy dog while testing entropy bounds.
+
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+Huffman coding builds an optimal prefix-free binary tree from byte frequencies.
+Frequent symbols receive shorter bit codes, so skewed text files shrink well.
