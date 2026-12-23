@@ -1,0 +1,10 @@
+File,Mode,Orig_Bytes,Comp_Bytes,Saved_Pct,Entropy_H,Avg_Code_Len_L,Total_Bits_Per_Byte,Enc_ms,Dec_ms,Verify
+edge_empty.txt,stored,0,12,0,0,0,0,0.00174,6e-05,PASS
+edge_single.txt,huffman,10000,1273,87.27,0,1,1.0184,0.05782,0.02448,PASS
+edge_abracadabra.txt,huffman,11,62,-463.636,2.04037,2.09091,45.0909,0.00378,0.00176,PASS
+edge_all256.bin,huffman,256,2574,-905.469,8,8,80.4375,0.06504,0.05194,PASS
+text_book.txt,huffman,152383,88548,41.8912,4.59992,4.62859,4.64871,1.54304,1.14048,PASS
+code_sample.cpp,huffman,124845,74746,40.129,4.73662,4.76165,4.78968,1.10986,0.9567,PASS
+image_uncompressed.bmp,huffman,230454,99007,57.0383,3.35981,3.42706,3.43694,1.21472,0.95504,PASS
+compressed_random.bin,huffman,150000,152318,-1.54533,7.99865,8,8.12363,1.26532,1.8467,PASS
+repetitive_log.txt,huffman,206464,102256,50.4727,3.91399,3.95326,3.96218,1.2658,1.57594,PASS
